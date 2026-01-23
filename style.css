@@ -1,0 +1,44 @@
+body {
+    background-color: pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+     }
+
+     h1 {
+        text-transform: uppercase;
+        margin: 10px 0;
+        color: red;
+        }
+        p {
+            font-size: 14px;
+            color: black;
+        }
+
+        button{
+            background-color: beige;
+            color:black;
+            border: 1px;
+            border-radius: 10px;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: aquamarine;
+        }
+
+        video {
+            height: 250px;
+            width: 250px;
+            border-radius: 50%;
+            border: 15px solid red;
+            object-fit: cover;
+        }
+
+        .tarjeta  {
+
+            background-color: azure;
+            border:10px solid blueviolet;
+            text-align: center;
+        }
